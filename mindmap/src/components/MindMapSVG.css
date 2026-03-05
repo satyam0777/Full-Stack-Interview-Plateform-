@@ -1,0 +1,102 @@
+.mindmap-svg {
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.mindmap-svg:active {
+  cursor: grabbing;
+}
+
+/* Branch Line */
+.branch-line {
+  transition: opacity 0.3s ease;
+}
+
+/* Branch Hub */
+.branch-hub {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.branch-hub:hover {
+  r: 65;
+  filter: url(#drop-shadow) brightness(1.1);
+}
+
+.branch-hub.selected {
+  stroke-width: 5;
+  filter: url(#drop-shadow) brightness(1.2);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+/* Branch Label */
+.branch-label {
+  pointer-events: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+}
+
+.node-count {
+  pointer-events: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+}
+
+/* Node Circle */
+.node-circle {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.node-circle:hover {
+  r: 40;
+  filter: url(#drop-shadow) brightness(0.95);
+  stroke-width: 4;
+}
+
+/* Node Label */
+.node-label {
+  pointer-events: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+}
+
+/* Center Hub */
+.center-hub {
+  pointer-events: none;
+  animation: centerGlow 3s ease-in-out infinite;
+}
+
+@keyframes centerGlow {
+  0%, 100% {
+    filter: url(#drop-shadow) brightness(1);
+  }
+  50% {
+    filter: url(#drop-shadow) brightness(1.15);
+  }
+}
+
+.center-text,
+.center-subtext {
+  pointer-events: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+}
